@@ -1,0 +1,15 @@
+[package]
+name = "ts-syntax"
+version = "0.1.0"
+edition = "2024"
+description = "Text-source-agnostic Tree-sitter syntax highlighting, text objects, and structural motions"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/mrampazz/ts-syntax"
+keywords = ["tree-sitter", "syntax", "text-objects", "editor"]
+categories = ["parsing", "text-processing"]
+
+[dependencies]
+libloading = "0.9.1"
+regex = "1.13.2"
+tree-sitter = "0.27.2"
+tree-sitter-language = "0.1.9"
